@@ -145,7 +145,7 @@ export const blogArticles: BlogArticle[] = [
           "Zoek op 'site:jouwdomein.nl' in Google. Als je minder pagina's ziet dan je hebt, is er een probleem.",
           "Gebruik de 'URL inspectie' tool om te zien wat Google daadwerkelijk ziet op je pagina's.",
           "Check de Core Web Vitals rapportage. Scores onder 'Goed' kunnen je rankings negatief beïnvloeden.",
-          "Experts adviseren om dit maandelijks te controleren. Kleine problemen worden grote problemen als je ze negeert."
+          "Controleer dit elke maand. Kleine problemen worden grote problemen als je ze negeert."
         ]
       },
       {
@@ -154,7 +154,7 @@ export const blogArticles: BlogArticle[] = [
           "Google schrijft in de eigen documentatie dat de canonical bij voorkeur al in de HTML staat, en niet pas door JavaScript wordt toegevoegd. Hoe meer er direct in de HTML staat, hoe minder er mis kan gaan.",
           "Veelgemaakte fout: aannemen dat Google alles ziet wat jij in je browser ziet. Controleer het met de URL-inspectie in Search Console.",
           "Kijk zelf naar de zoekresultaten voor jouw zoekwoorden en bekijk de broncode van de pagina's bovenaan. Staat de tekst daar direct in de HTML?",
-          "De trend is duidelijk: voor SEO-kritische websites kiezen experts voor statische oplossingen. React is perfect voor web applicaties, niet voor marketing websites."
+          "Voor websites die van Google afhankelijk zijn, is statisch de veilige keuze. React is sterk voor webapplicaties, minder voor marketingwebsites."
         ],
       }
     ],
@@ -201,7 +201,7 @@ export const blogArticles: BlogArticle[] = [
       },
       {
         question: "Wat als ik zowel een app als een marketing website nodig heb?",
-        answer: "Experts adviseren een hybride aanpak: statische marketing website voor SEO, aparte React app voor functionaliteit. Dit is wat Netflix, Airbnb en andere grote bedrijven doen."
+        answer: "Een hybride aanpak werkt vaak goed: een statische marketingwebsite voor de vindbaarheid en een aparte React-app voor de functionaliteit."
       },
       {
         question: "Hoeveel kost het om te laten fixen door een developer?",
@@ -510,7 +510,7 @@ export const blogArticles: BlogArticle[] = [
         heading: "Welke bedrijven zijn succesvol overgestapt?",
         content: [
           "Gemeenschappelijk: allemaal kleine bedrijven met relatief statische content. Geen van hen miste de 'features' van hun oude platform.",
-          "De meeste zeggen hetzelfde: 'Ik wist niet dat het zo simpel was. Ik wou dat ik eerder was overgestapt.'"
+          "Het werk valt meestal mee: teksten kopiëren, een nieuwe site laten genereren en je domein omzetten."
         ],
       }
     ],
@@ -659,7 +659,7 @@ export const blogArticles: BlogArticle[] = [
           "Optie 2: Headless WordPress. Gebruik WordPress als CMS en serveer statische pagina's. Dit is ontwikkelwerk waarvoor je een developer nodig hebt.",
           "Optie 3: Volledig statisch. Gebruik een AI website generator voor statische HTML. Kosten: fractie van WordPress. Resultaat: uitstekend.",
           "Voor content-sites zonder dagelijkse updates is optie 3 de duidelijke winnaar. Geen onderhoud, geen updates, geen hacks.",
-          "SEO-experts zoals Barry Schwartz adviseren statisch voor marketing sites. WordPress blijft relevant voor complexe applicaties."
+          "Statisch past goed bij marketingsites. WordPress blijft zinvol voor sites met veel functies of dagelijkse updates."
         ]
       },
       {
@@ -861,13 +861,12 @@ export const blogArticles: BlogArticle[] = [
         ]
       },
       {
-        heading: "Wat zeggen experts over AI website generatie?",
+        heading: "Hoe serieus is AI-websitegeneratie?",
         content: [
-          "Forbes Technology Council: 'AI website builders democratiseren web development. Geen reden meer voor kleine bedrijven om geen website te hebben.'",
+          "AI-websitebouwers verlagen de drempel: ook een klein bedrijf zonder technische kennis kan nu een eigen site hebben.",
           "AI wordt steeds vaker gebruikt bij het maken van websites. De drempel om te beginnen is lager dan ooit.",
           "Webdesigners zelf geven aan dat AI hun werk verandert. Routine websites worden geautomatiseerd; zij focussen op maatwerk.",
-          "Y Combinator heeft meerdere AI website startups gefinancierd. Dit is waar de investeerders geld op zetten.",
-          "De consensus: AI is niet 'de toekomst' - het is het heden. Wie nu niet meegaat, betaalt te veel."
+          "AI is geen toekomstmuziek meer; je kunt het vandaag gebruiken. Blijf wel zelf verantwoordelijk voor wat er op je site staat."
         ],
       },
       {
@@ -1391,7 +1390,7 @@ export const blogArticles: BlogArticle[] = [
       {
         heading: "Welke elementen maken een stadspagina uniek?",
         content: [
-          "Lokale testimonials: 'Jan uit Amstelveen: Binnen een uur waren ze er!' Reviews per regio.",
+          "Lokale aanbevelingen: laat echte klanten uit die plaats aan het woord, met hun toestemming.",
           "Specifieke diensten: 'Veel huizen in Eindhoven Strijp hebben laatste-generatie cv-ketels die speciale expertise vereisen.'",
           "Lokale prijzen: noem bijvoorbeeld je voorrijkosten per plaats, als die verschillen.",
           "Regionale kennis: beschrijf wat je in die plaats vaak tegenkomt, zoals oudere leidingen in een bepaalde wijk. Gebruik alleen wat je zelf weet.",
