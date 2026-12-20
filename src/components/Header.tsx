@@ -62,8 +62,8 @@ const Header = ({
           
           {/* Desktop CTA */}
           <Button asChild className="hidden sm:inline-flex bg-gradient-to-r from-primary to-secondary hover:opacity-90">
-            <a href={AFFILIATE_LINK} target="_blank" rel="noopener noreferrer" aria-label="Probeer de #1 AI Tool (opent in nieuw tabblad)">
-              Probeer de #1 AI Tool
+            <a href={AFFILIATE_LINK} target="_blank" rel="noopener noreferrer" aria-label="Probeer Gitpage (opent in nieuw tabblad)">
+              Probeer Gitpage
               <ExternalLink className="ml-2 h-4 w-4" aria-hidden="true" />
             </a>
           </Button>

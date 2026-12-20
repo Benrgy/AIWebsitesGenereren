@@ -52,8 +52,8 @@ const Vergelijking = () => {
         description: "Moderne AI-gestuurde oplossing met eenmalige betaling en statische HTML output",
         brand: "AI Website Generator",
         rating: 4.8,
-        price: "0.50",
-        priceCurrency: "EUR"
+        price: "299",
+        priceCurrency: "USD"
       }
     ]
   });
@@ -66,7 +66,7 @@ const Vergelijking = () => {
     },
     {
       question: "Wat kost een website per jaar bij Wix?",
-      answer: "Wix kost gemiddeld €350+ per jaar als je alle kosten optelt: abonnement (€18-45/maand), domein, e-mail en premium features. Met een AI website generator betaal je eenmalig slechts €0,50 per website."
+      answer: "Wix kost gemiddeld €350+ per jaar als je alle kosten optelt: abonnement (€18-45/maand), domein, e-mail en premium features. Gitpage Pro kost 299 dollar eenmalig voor onbeperkt websites (prijs op 20-12-2026)."
     },
     {
       question: "Waarom is een statische website sneller dan WordPress?",
@@ -137,7 +137,7 @@ const Vergelijking = () => {
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Button asChild size="lg" className="bg-gradient-to-r from-primary to-secondary hover:opacity-90 shadow-lg">
                 <a href={AFFILIATE_LINK} target="_blank" rel="noopener noreferrer">
-                  Ontdek de #1 Alternatief <ArrowRight className="ml-2 h-5 w-5" />
+                  Ontdek het Alternatief <ArrowRight className="ml-2 h-5 w-5" />
                 </a>
               </Button>
               <Button asChild variant="outline" size="lg">
@@ -303,7 +303,7 @@ const Vergelijking = () => {
                       <div className="flex flex-col items-center gap-1">
                         <div className="flex items-center gap-1">
                           <Award className="h-4 w-4 text-primary" />
-                          <span className="font-bold text-primary">Onze #1 Keuze</span>
+                          <span className="font-bold text-primary">Onze Keuze</span>
                         </div>
                         <span className="text-xs text-primary/80">AI Website Generator</span>
                       </div>
@@ -466,7 +466,7 @@ const Vergelijking = () => {
               {/* AI Generator Card - Highlighted */}
               <div className="bg-primary/5 border-2 border-primary rounded-xl p-6">
                 <h3 className="font-bold text-lg text-primary mb-4 flex items-center gap-2">
-                  <Award className="h-5 w-5" /> Onze #1 Keuze
+                  <Award className="h-5 w-5" /> Onze Keuze
                 </h3>
                 <div className="space-y-3 text-sm">
                   <div className="flex justify-between"><span className="text-muted-foreground">Setup Tijd:</span><span className="font-semibold text-primary">5 minuten</span></div>

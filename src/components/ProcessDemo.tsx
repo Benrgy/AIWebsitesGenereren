@@ -69,7 +69,7 @@ const steps = [
     id: 3,
     icon: Rocket,
     title: "Auto Deploy",
-    description: "Automatisch gedeployed naar GitHub Pages",
+    description: "Automatisch gepubliceerd op GitLab Pages",
     mockContent: (
       <div className="p-4 space-y-3">
         <div className="flex items-center gap-2 text-xs">
@@ -91,7 +91,7 @@ const steps = [
           </div>
           <div className="flex items-center gap-1">
             <div className="h-3 w-3 border-2 border-primary border-t-transparent rounded-full animate-spin" />
-            <span>Pushing to GitHub...</span>
+            <span>Pushing to GitLab...</span>
           </div>
         </div>
         <div className="h-1.5 bg-muted rounded-full overflow-hidden">
@@ -109,7 +109,7 @@ const steps = [
       <div className="p-4 space-y-3">
         <div className="flex items-center gap-2 px-2 py-1 bg-muted rounded text-[10px] font-mono">
           <Globe className="h-3 w-3 text-primary" />
-          <span className="text-muted-foreground">https://jouw-site.github.io</span>
+          <span className="text-muted-foreground">https://jouw-site.gitlab.io</span>
         </div>
         <div className="border rounded-lg overflow-hidden bg-background">
           <div className="h-3 bg-muted flex items-center gap-1 px-2">

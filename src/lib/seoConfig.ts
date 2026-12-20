@@ -62,7 +62,7 @@ export const SEO_CONFIG = {
     alternateName: "AI Website Generator Nederland & België",
     url: "https://aiwebsitesgenereren.nl",
     logo: "https://aiwebsitesgenereren.nl/favicon.png",
-    description: "Genereer professionele websites met AI in minuten. De #1 AI website generator voor Nederland en België. Geen technische kennis nodig.",
+    description: "Genereer professionele websites met AI in minuten. Voor Nederland en België. Geen technische kennis nodig.",
     foundingDate: "2024",
     areaServed: ["NL", "BE"],
     availableLanguage: ["nl"],
@@ -283,15 +283,6 @@ export const generateComparisonSchema = (params: {
             "name": product.brand 
           }
         }),
-        ...(product.rating && {
-          "aggregateRating": {
-            "@type": "AggregateRating",
-            "ratingValue": product.rating,
-            "bestRating": 5,
-            "worstRating": 1,
-            "ratingCount": 100
-          }
-        }),
         ...(product.price && {
           "offers": {
             "@type": "Offer",
@@ -445,7 +436,7 @@ export const generateLocalBusinessSchema = () => ({
     "Portfolio Website",
   ],
   "knowsLanguage": ["nl", "nl-NL", "nl-BE"],
-  "slogan": "Professionele website in 5 minuten met AI",
+  "slogan": "Professionele website in minuten met AI",
   "hasOfferCatalog": {
     "@type": "OfferCatalog",
     "name": "AI Website Generator Services",

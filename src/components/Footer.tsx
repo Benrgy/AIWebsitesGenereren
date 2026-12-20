@@ -14,7 +14,7 @@ const Footer = () => {
               AI<span className="text-primary">WebsitesGenereren</span>
             </Link>
             <p className="text-sm text-muted-foreground mt-2">
-              De #1 AI Website Generator voor Nederland & België. Professionele websites zonder code.
+              AI-websites maken, uitgelegd voor Nederland & België. Professionele websites zonder code.
             </p>
           </div>
 

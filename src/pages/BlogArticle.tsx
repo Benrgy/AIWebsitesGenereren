@@ -301,7 +301,7 @@ const BlogArticle = () => {
                     Klaar om te beginnen?
                   </h2>
                   <p className="text-primary-foreground/90 mb-5 text-sm sm:text-base max-w-lg mx-auto">
-                    Met de #1 AI website generator maak je in minuten een professionele website. Geen technische kennis nodig.
+                    Met een AI website generator maak je in minuten een professionele website. Geen technische kennis nodig.
                   </p>
                   <Button asChild size="lg" variant="secondary" className="text-foreground font-semibold">
                     <a href={AFFILIATE_LINK} target="_blank" rel="noopener noreferrer">

@@ -60,26 +60,6 @@ const Index = () => {
     "SEO Campagne Sites"
   ];
 
-  const testimonials = [
-    {
-      quote: "Ik heb binnen 10 minuten een professionele landingspagina voor mijn app gemaakt. Wat normaal dagen zou kosten, was in een fractie van de tijd klaar. De automatische SEO-optimalisatie is geweldig!",
-      name: "Martijn de Vries",
-      role: "App Ontwikkelaar",
-      initial: "M"
-    },
-    {
-      quote: "Als SEO-bureau hebben we dit ingezet voor meerdere klanten. De pure HTML-uitvoer scoort direct goed in Google. Perfect voor snelle klantdemo's en campagnes.",
-      name: "Lisa van den Berg",
-      role: "SEO Specialist",
-      initial: "L"
-    },
-    {
-      quote: "Geen technische kennis nodig en toch een professionele website. De AI-generatie begrijpt precies wat ik nodig heb voor mijn lokale bedrijf.",
-      name: "Peter Jansen",
-      role: "Ondernemer",
-      initial: "P"
-    }
-  ];
 
   // Schema.org structured data using centralized SEO config
   const organizationSchema = generateOrganizationSchema();
@@ -94,25 +74,20 @@ const Index = () => {
     "operatingSystem": "Web",
     "offers": {
       "@type": "Offer",
-      "price": "0",
-      "priceCurrency": "EUR",
-      "description": "Éénmalige betaling, geen abonnement"
-    },
-    "aggregateRating": {
-      "@type": "AggregateRating",
-      "ratingValue": "4.9",
-      "ratingCount": "1247"
+      "price": "299",
+      "priceCurrency": "USD",
+      "description": "Gitpage Pro, eenmalige betaling"
     }
   };
 
   const faqSchema = generateFAQSchema([
     {
       question: "Hoe maak ik een website zonder technische kennis?",
-      answer: "Met de nieuwste AI website generators typ je gewoon wat je wilt en krijg je automatisch een professionele website. Geen code kennis nodig, direct online in 5 minuten."
+      answer: "Met de nieuwste AI website generators typ je gewoon wat je wilt en krijg je automatisch een professionele website. Geen codekennis nodig, binnen enkele minuten online."
     },
     {
       question: "Hoeveel kost een website maken?",
-      answer: "Met onze aanbevolen AI tool betaal je geen maandelijks abonnement. Eenmalig een kleine vergoeding per website, veel goedkoper dan traditionele website bouwers."
+      answer: "Gitpage Pro kost 299 dollar, eenmalig, voor onbeperkt websites (prijs op gitpage.site op 20-12-2026). Er is geen maandelijks abonnement. Het AI-verbruik loopt via je eigen OpenRouter-sleutel."
     },
     {
       question: "Waarom is statische HTML beter voor SEO?",
@@ -127,11 +102,11 @@ const Index = () => {
   return (
     <div className="min-h-screen bg-background">
       <SEOHead
-        title="AI Website Generator NL/BE | Website in 5 Minuten"
-        description="Genereer professionele websites met AI. Geen code, gratis hosting, SEO-geoptimaliseerd. De #1 AI website builder voor NL & BE."
+        title="AI Website Generator NL/BE | Website in Minuten"
+        description="Genereer professionele websites met AI. Geen code, gratis hosting, SEO-geoptimaliseerd. Voor Nederland en België."
         keywords="ai website generator, website maken met ai, ai websites genereren, website bouwen zonder code, gratis website maken, seo website, statische html website, nederland, belgie, ai website builder"
         canonical="/"
-        aiSummary="AI Websites Genereren is de #1 AI website generator voor Nederland en België. Genereer binnen 5 minuten een professionele, SEO-geoptimaliseerde website met AI. Statische HTML output, éénmalige betaling, gratis GitHub Pages hosting."
+        aiSummary="AI Websites Genereren helpt je een website te maken met AI, voor Nederland en België. Genereer binnen enkele minuten een professionele, SEO-geoptimaliseerde website met AI. Statische HTML output, éénmalige betaling, gratis hosting op GitLab Pages."
         aiTopic="AI Website Generator, Website Bouwen met AI, No-Code Website Builder Nederland"
         schemas={[organizationSchema, websiteSchema, localBusinessSchema, softwareSchema, faqSchema, breadcrumbSchema]}
       />
@@ -493,8 +468,8 @@ const Index = () => {
                   <span className="font-semibold text-primary">Inbegrepen</span>
                 </div>
                 <div className="flex justify-between items-center py-3 mt-4 bg-primary/10 rounded-lg px-4">
-                  <span className="font-semibold">Per Website</span>
-                  <span className="font-bold text-primary text-xl">~€0,50</span>
+                  <span className="font-semibold">Gitpage Pro, eenmalig</span>
+                  <span className="font-bold text-primary text-xl">$299</span>
                 </div>
               </div>
             </div>
@@ -520,7 +495,7 @@ const Index = () => {
                 <Globe className="h-6 w-6 text-primary" />
               </div>
               <h4 className="font-semibold mb-1">Gratis Hosting</h4>
-              <p className="text-sm text-muted-foreground">GitHub Pages met SSL en CDN</p>
+              <p className="text-sm text-muted-foreground">GitLab Pages, eigen domein mogelijk</p>
             </div>
             <div className="text-center p-4">
               <div className="h-12 w-12 mx-auto mb-3 rounded-full bg-primary/10 flex items-center justify-center">
@@ -582,32 +557,21 @@ const Index = () => {
 
       {/* Testimonials */}
       <section className="py-20 bg-muted/30 border-t border-border/50">
-        <div className="container mx-auto px-4">
-          <div className="text-center mb-12">
-            <h2 className="text-3xl sm:text-4xl font-bold">
-              Wat Gebruikers Zeggen
-            </h2>
-          </div>
-
-          <div className="grid md:grid-cols-3 gap-8 max-w-5xl mx-auto">
-            {testimonials.map((testimonial, index) => (
-              <div 
-                key={index}
-                className="p-6 rounded-lg border bg-card shadow-card"
-              >
-                <p className="text-muted-foreground mb-6 italic">"{testimonial.quote}"</p>
-                <div className="flex items-center gap-3">
-                  <div className="h-10 w-10 rounded-full bg-gradient-primary flex items-center justify-center text-primary-foreground font-semibold">
-                    {testimonial.initial}
-                  </div>
-                  <div>
-                    <p className="font-semibold">{testimonial.name}</p>
-                    <p className="text-sm text-muted-foreground">{testimonial.role}</p>
-                  </div>
-                </div>
-              </div>
-            ))}
-          </div>
+        <div className="container mx-auto px-4 text-center max-w-2xl">
+          <h2 className="text-3xl sm:text-4xl font-bold">
+            Wat Gebruikers Zeggen
+          </h2>
+          <p className="text-muted-foreground mt-4">
+            Gitpage toont op de eigen site twaalf beoordelingen van gebruikers, elk met een link naar het origineel op Uneed. Lees ze daar zelf na.
+          </p>
+          <a
+            href="https://www.uneed.best/tool/gitpage-site/reviews"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-block mt-6 text-primary font-medium underline"
+          >
+            Bekijk de beoordelingen op Uneed
+          </a>
         </div>
       </section>
 
@@ -643,7 +607,7 @@ const Index = () => {
                   <span className="font-semibold">Hoeveel kost het om een website te maken?</span>
                 </AccordionTrigger>
                 <AccordionContent className="text-muted-foreground">
-                  Je betaalt alleen per website die je genereert, gemiddeld rond €0,50 per site. Er zijn geen abonnementen, geen verborgen kosten en geen maandelijkse fees. Je krijgt ook gratis hosting via GitHub Pages met SSL en CDN inbegrepen.
+                  Gitpage Pro kost 299 dollar, eenmalig, voor onbeperkt websites (prijs op gitpage.site op 20-12-2026). Er is geen maandelijks abonnement. Je hebt wel een GitLab-account en een OpenRouter-sleutel nodig; het AI-verbruik loopt via die sleutel. Hosting op GitLab Pages is gratis.
                 </AccordionContent>
               </AccordionItem>
 
@@ -652,7 +616,7 @@ const Index = () => {
                   <span className="font-semibold">Heb ik technische kennis nodig?</span>
                 </AccordionTrigger>
                 <AccordionContent className="text-muted-foreground">
-                  Nee, je hebt geen programmeerkennis nodig. Je vult simpelweg een formulier in met je wensen (keyword, taal, contactgegevens) en onze AI genereert automatisch een complete, professionele website. Het hele proces duurt gemiddeld slechts 4 minuten.
+                  Nee, je hebt geen programmeerkennis nodig. Je kiest een sjabloon en vult een formulier in (kop, diensten, merkkleur, logo); de AI maakt daarna de site. Vooraf koppel je eenmalig een GitLab-account en een OpenRouter-sleutel. Dat is instelwerk van een paar minuten, geen programmeren.
                 </AccordionContent>
               </AccordionItem>
 
@@ -688,7 +652,7 @@ const Index = () => {
                   <span className="font-semibold">Kan ik mijn eigen domein gebruiken?</span>
                 </AccordionTrigger>
                 <AccordionContent className="text-muted-foreground">
-                  Ja, je kunt je eigen domein koppelen aan je gegenereerde website. Standaard krijg je een gratis URL via GitHub Pages, maar je kunt eenvoudig je eigen domein instellen. Aangezien je volledige toegang hebt tot de broncode, kun je de site ook naar elke andere hosting provider verplaatsen.
+                  Ja, je kunt je eigen domein koppelen aan je gegenereerde website. Standaard krijg je een gratis adres via GitLab Pages, maar je kunt eenvoudig je eigen domein instellen. Aangezien je volledige toegang hebt tot de broncode, kun je de site ook naar elke andere hosting provider verplaatsen.
                 </AccordionContent>
               </AccordionItem>
 
@@ -697,7 +661,7 @@ const Index = () => {
                   <span className="font-semibold">In welke talen kan ik websites genereren?</span>
                 </AccordionTrigger>
                 <AccordionContent className="text-muted-foreground">
-                  We ondersteunen momenteel Nederlands, Engels, Duits, Frans, Spaans en Portugees. De AI genereert alle content, meta tags en beleidspagina's in de door jou gekozen taal. Perfect voor internationale campagnes of lokale SEO in verschillende landen.
+                  Gitpage noemt op de eigen site geen lijst met ondersteunde talen. Je levert je eigen teksten aan in het formulier en past de inhoud daarna aan met de AI-editor. Controleer vooraf of de taal die je nodig hebt goed werkt.
                 </AccordionContent>
               </AccordionItem>
 
@@ -706,7 +670,7 @@ const Index = () => {
                   <span className="font-semibold">Hoe snel is mijn website live?</span>
                 </AccordionTrigger>
                 <AccordionContent className="text-muted-foreground">
-                  Gemiddeld is je website binnen 4 minuten live na het invullen van het formulier. De AI genereert de content, het design systeem wordt toegepast, en de site wordt automatisch gedeployed naar GitHub Pages met SSL certificaat en CDN. Je ontvangt direct een werkende URL.
+                  Volgens Gitpage is je website binnen enkele minuten klaar na het invullen van het formulier. De site wordt in je eigen GitLab-repository gezet en gepubliceerd op GitLab Pages.
                 </AccordionContent>
               </AccordionItem>
 
@@ -715,7 +679,7 @@ const Index = () => {
                   <span className="font-semibold">Heb ik volledige toegang tot de broncode?</span>
                 </AccordionTrigger>
                 <AccordionContent className="text-muted-foreground">
-                  Ja, je hebt 100% eigendom en toegang tot alle broncode. De website wordt opgeslagen in een GitHub repository waar je volledige controle over hebt. Je kunt de code aanpassen, uitbreiden, of verplaatsen naar een andere hosting provider wanneer je maar wilt. Geen vendor lock-in.
+                  Ja, je hebt 100% eigendom en toegang tot alle broncode. De website wordt opgeslagen in je eigen GitLab-repository waar je volledige controle over hebt. Je kunt de code aanpassen, uitbreiden, of verplaatsen naar een andere hosting provider wanneer je maar wilt. Geen vendor lock-in.
                 </AccordionContent>
               </AccordionItem>
             </Accordion>

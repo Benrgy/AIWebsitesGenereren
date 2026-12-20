@@ -88,7 +88,7 @@ export const blogArticles: BlogArticle[] = [
         content: [
           "Stel je voor: je maakt een mooie tekening, maar je verstopt hem in een doos. Google is als een bezoeker die snel door je kamer loopt. Als de tekening verstopt zit, ziet Google hem niet!",
           "React werkt zo: de tekening (je website inhoud) zit verstopt in een doos (JavaScript). Pas als de bezoeker de doos opent, ziet hij de tekening. Maar Google opent niet altijd elke doos.",
-          "Volgens Google's John Mueller verwerkt Googlebot JavaScript websites in twee stappen. Eerst wordt de basis HTML geladen. Daarna pas de JavaScript content. Dit kan dagen tot weken duren.",
+          "Volgens de documentatie van Google Search Central verwerkt Google JavaScript-pagina's in drie fasen: crawlen, renderen en indexeren. Inhoud die pas door JavaScript verschijnt, komt dus later in beeld dan tekst die al in de HTML staat.",
           "Research van Merkle toont aan dat 73% van de websites met client-side rendering indexeringsproblemen hebben. Dit betekent dat je prachtige React website simpelweg onzichtbaar is voor potentiële klanten."
         ],
         calloutStat: "73% van client-side rendered websites heeft indexeringsproblemen - Merkle Digital Report 2024"
@@ -155,7 +155,7 @@ export const blogArticles: BlogArticle[] = [
       {
         heading: "Wat zeggen SEO experts over React versus statisch?",
         content: [
-          "Volgens John Mueller van Google: 'Voor puur content websites raden we statische HTML aan. Het is simpeler en betrouwbaarder voor indexering.'",
+          "Google schrijft in de eigen documentatie dat de canonical bij voorkeur al in de HTML staat, en niet pas door JavaScript wordt toegevoegd. Hoe meer er direct in de HTML staat, hoe minder er mis kan gaan.",
           "Barry Adams, technisch SEO consultant: 'Ik zie wekelijks bedrijven die duizenden euro's hebben uitgegeven aan React websites die Google niet kan lezen.'",
           "Data van SE Ranking toont dat 82% van de top 10 posities in Nederlandse zoekresultaten statische of server-rendered websites zijn.",
           "De trend is duidelijk: voor SEO-kritische websites kiezen experts voor statische oplossingen. React is perfect voor web applicaties, niet voor marketing websites."

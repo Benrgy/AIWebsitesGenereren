@@ -155,7 +155,7 @@ const Blog = () => {
               💡 Snel Antwoord: Hoe Maak Je Een Website?
             </h2>
             <p className="text-lg text-muted-foreground mb-6">
-              Met <strong>de beste AI website generator</strong> maak je in 5 minuten een professionele website. 
+              Met <strong>de beste AI website generator</strong> maak je in enkele minuten een professionele website. 
               Je typt wat je wilt, de AI maakt het. Geen code nodig, geen abonnement, direct online.
             </p>
             <Button asChild className="bg-gradient-to-r from-primary to-secondary hover:opacity-90">
@@ -236,7 +236,7 @@ const Blog = () => {
               <div className="h-16 w-16 rounded-full bg-primary-foreground/20 flex items-center justify-center mx-auto mb-4">
                 <Zap className="h-8 w-8 text-primary-foreground" />
               </div>
-              <h3 className="font-semibold text-primary-foreground mb-2">5 Minuten</h3>
+              <h3 className="font-semibold text-primary-foreground mb-2">In Minuten</h3>
               <p className="text-primary-foreground/80 text-sm">
                 Van idee naar live website
               </p>
