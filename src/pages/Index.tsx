@@ -607,7 +607,7 @@ const Index = () => {
                   <span className="font-semibold">Hoeveel kost het om een website te maken?</span>
                 </AccordionTrigger>
                 <AccordionContent className="text-muted-foreground">
-                  Gitpage Pro kost 299 dollar, eenmalig, voor onbeperkt websites (prijs op gitpage.site op 20-12-2026). Er is geen maandelijks abonnement. Je hebt wel een GitLab-account en een OpenRouter-sleutel nodig; het AI-verbruik loopt via die sleutel. Hosting op GitLab Pages is gratis.
+                  Gitpage Pro kost 299 dollar, eenmalig, voor onbeperkt websites (prijs op gitpage.site op 20-12-2026). Er is geen maandelijks abonnement. Je hebt wel een GitLab-account en een OpenRouter-sleutel nodig; het AI-verbruik betaal je rechtstreeks aan OpenRouter (tegoed vanaf 5 dollar). Hosting op GitLab Pages is gratis.
                 </AccordionContent>
               </AccordionItem>
 
@@ -616,7 +616,7 @@ const Index = () => {
                   <span className="font-semibold">Heb ik technische kennis nodig?</span>
                 </AccordionTrigger>
                 <AccordionContent className="text-muted-foreground">
-                  Nee, je hebt geen programmeerkennis nodig. Je kiest een sjabloon en vult een formulier in (kop, diensten, merkkleur, logo); de AI maakt daarna de site. Vooraf koppel je eenmalig een GitLab-account en een OpenRouter-sleutel. Dat is instelwerk van een paar minuten, geen programmeren.
+                  Nee, je hebt geen programmeerkennis nodig. Je kiest een sjabloon en vult een formulier in (kop, diensten, merkkleur, logo); de AI maakt daarna de site. Vooraf koppel je eenmalig een GitLab-account en een OpenRouter-sleutel. Volgens de documentatie van Gitpage kost dat ongeveer tien minuten en het is geen programmeren. GitLab vraagt wel om je account te bevestigen (e-mail, telefoon en soms een betaalkaart) voordat je site online kan.
                 </AccordionContent>
               </AccordionItem>
 
@@ -661,7 +661,7 @@ const Index = () => {
                   <span className="font-semibold">In welke talen kan ik websites genereren?</span>
                 </AccordionTrigger>
                 <AccordionContent className="text-muted-foreground">
-                  Gitpage noemt op de eigen site geen lijst met ondersteunde talen. Je levert je eigen teksten aan in het formulier en past de inhoud daarna aan met de AI-editor. Controleer vooraf of de taal die je nodig hebt goed werkt.
+                  Bij het bouwen kies je de taal van de site. Het formulier biedt twaalf talen, waaronder Nederlands, Engels, Duits, Frans en Spaans. Alle inhoud wordt in de gekozen taal gemaakt.
                 </AccordionContent>
               </AccordionItem>
 
