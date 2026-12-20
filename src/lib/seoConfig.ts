@@ -267,7 +267,7 @@ export const generateComparisonSchema = (params: {
   "url": params.url,
   "mainEntity": {
     "@type": "ItemList",
-    "name": "Vergelijking Website Builders 2025",
+    "name": "Vergelijking Website Builders 2026",
     "description": params.description,
     "numberOfItems": params.products.length,
     "itemListElement": params.products.map((product, index) => ({

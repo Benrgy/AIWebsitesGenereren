@@ -19,30 +19,24 @@ const SKOOL_LINK = "https://www.skool.com/online-ninja-5346/about?ref=132dd3be98
 const Vergelijking = () => {
   // Schema.org: Product Comparison
   const comparisonSchema = generateComparisonSchema({
-    title: "Website Builders Vergelijking 2025",
+    title: "Website Builders Vergelijking 2026",
     description: "Eerlijke vergelijking van Wix, Squarespace, WordPress en AI website generators. Ontdek welke optie het beste is voor jouw situatie en budget.",
     url: getFullUrl("/vergelijking"),
     products: [
       {
         name: "WordPress",
-        description: "Open-source CMS met hoge technische drempel en beveiligingsrisico's",
-        brand: "Automattic",
-        price: "15-50",
-        priceCurrency: "EUR"
+        description: "Open-source CMS dat je zelf host en onderhoudt",
+        brand: "WordPress.org"
       },
       {
         name: "Wix",
-        description: "Drag-and-drop website builder met maandelijkse abonnementen",
-        brand: "Wix.com",
-        price: "18-45",
-        priceCurrency: "EUR"
+        description: "Websitebouwer met editor en abonnement",
+        brand: "Wix.com"
       },
       {
         name: "Squarespace",
-        description: "Design-gefocuste website builder met beperkte flexibiliteit",
-        brand: "Squarespace",
-        price: "18-40",
-        priceCurrency: "EUR"
+        description: "Websitebouwer met sjablonen en abonnement",
+        brand: "Squarespace"
       },
       {
         name: "AI Website Generator",
@@ -57,8 +51,8 @@ const Vergelijking = () => {
   // Schema.org: FAQ
   const faqSchema = generateFAQSchema([
     {
-      question: "Waarom is WordPress onveilig?",
-      answer: "WordPress wordt dagelijks meer dan 30.000 keer gehackt vanwege kwetsbare plugins en thema's. Statische HTML websites hebben geen database of server-side code, waardoor ze praktisch niet te hacken zijn."
+      question: "Is WordPress onveilig?",
+      answer: "Niet per definitie. WordPress draait op een database, thema's en plugins die regelmatig updates nodig hebben; wie updates overslaat, loopt risico. Een statische HTML-site heeft geen database en geen serverscript en daardoor veel minder aanvalsoppervlak."
     },
     {
       question: "Wat kost een website per jaar bij Wix?",
@@ -66,15 +60,15 @@ const Vergelijking = () => {
     },
     {
       question: "Waarom is een statische website sneller dan WordPress?",
-      answer: "Statische websites bestaan uit kant-en-klare HTML bestanden die direct geladen worden. WordPress moet elke pagina dynamisch opbouwen vanuit een database, wat 3-10x langzamer is."
+      answer: "Statische websites bestaan uit kant-en-klare HTML bestanden die direct geladen worden. WordPress bouwt een pagina op uit een database, tenzij er caching aanstaat. Dat kost extra tijd."
     },
     {
-      question: "Kan ik mijn Wix website exporteren?",
-      answer: "Nee, Wix websites kunnen niet geëxporteerd worden. Dit is vendor lock-in: je blijft betalen of verliest alles. Met statische HTML websites heb je volledige controle over je bestanden."
+      question: "Kan ik mijn Wix-website meenemen naar een andere hoster?",
+      answer: "Een Wix-site staat op het platform van Wix. Lees in het helpcentrum van Wix wat je kunt exporteren voordat je begint. Bij een statische HTML-site heb je de bestanden zelf in handen."
     },
     {
       question: "Wat is de beste website builder voor SEO?",
-      answer: "Statische HTML websites scoren het beste voor SEO vanwege snelle laadtijden, schone code en perfecte Core Web Vitals. AI website generators maken automatisch SEO-geoptimaliseerde statische websites."
+      answer: "Geen bouwer scoort vanzelf het beste. Statische HTML geeft een goede basis: Google kan de pagina direct lezen en de pagina is licht. Hoe hoog je komt, hangt af van je inhoud."
     }
   ]);
 
@@ -86,7 +80,7 @@ const Vergelijking = () => {
 
   // Schema.org: WebPage for page identification
   const webPageSchema = generateWebPageSchema({
-    title: "Website Builders Vergelijken 2025",
+    title: "Website Builders Vergelijken 2026",
     description: "Eerlijke vergelijking van Wix, Squarespace, WordPress en AI website generators.",
     url: getFullUrl("/vergelijking"),
     breadcrumbs: [
@@ -104,9 +98,9 @@ const Vergelijking = () => {
       <SEOHead
         title="Website Builders Vergelijken 2026 | Wix vs WP vs AI"
         description="Eerlijke vergelijking van Wix, Squarespace, WordPress en AI website generators. Kosten, snelheid en SEO in één overzicht."
-        keywords="wix vergelijken, squarespace review, wordpress problemen, beste website builder, ai website generator, website builder vergelijking 2025"
+        keywords="wix vergelijken, squarespace review, wordpress problemen, beste website builder, ai website generator, website builder vergelijking 2026"
         canonical="/vergelijking"
-        aiSummary="Deze vergelijking toont dat AI website generators superieur zijn aan WordPress, Wix en Squarespace: eenmalige betaling vs maandelijkse abonnementen, statische HTML voor snelheid en SEO, en geen beveiligingsrisico's."
+        aiSummary="Deze vergelijking zet WordPress, Wix, Squarespace en een AI-websitegenerator naast elkaar op kostenmodel, onderhoud en techniek: abonnement tegenover eenmalige betaling, en statische HTML tegenover een site met database."
         aiTopic="Website Builder Vergelijking, Wix Alternative, WordPress Alternative"
         schemas={[comparisonSchema, faqSchema, breadcrumbSchema, webPageSchema, organizationSchema]}
       />
@@ -124,11 +118,11 @@ const Vergelijking = () => {
             </div>
             <h1 className="text-3xl sm:text-5xl lg:text-6xl font-bold text-foreground leading-tight mb-6">
               De <span className="text-destructive">Harde Waarheid</span> Over<br />
-              Website Builders in 2025
+              Website Builders in 2026
             </h1>
             <p className="text-lg sm:text-xl text-muted-foreground max-w-3xl mx-auto mb-8">
-              Wix, Squarespace, WordPress... Ze beloven veel maar leveren weinig. 
-              Ontdek waarom <strong className="text-foreground">duizenden ondernemers overstappen</strong> naar een betere oplossing.
+              Wix, Squarespace, WordPress of een AI-generator: elke optie heeft kosten en werk die je niet meteen ziet. 
+              Hier staat <strong className="text-foreground">waar je op moet letten</strong> voor je kiest.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Button asChild size="lg" className="bg-gradient-to-r from-primary to-secondary hover:opacity-90 shadow-lg">
@@ -151,10 +145,10 @@ const Vergelijking = () => {
             <div className="text-center mb-12">
               <h2 className="text-2xl sm:text-3xl font-bold text-foreground mb-4">
                 <Skull className="inline-block h-8 w-8 text-destructive mr-3" />
-                Nachtmerries Die Ondernemers Wakker Houden
+                Zes Punten Om Vooraf Na Te Lopen
               </h2>
               <p className="text-muted-foreground max-w-2xl mx-auto">
-                Dit zijn echte scenario's die dagelijks gebeuren bij traditionele website builders
+                Geen verhalen van klanten, maar zaken die bij een traditionele websitebouwer kunnen spelen. Loop ze na voor je kiest.
               </p>
             </div>
 
@@ -164,14 +158,13 @@ const Vergelijking = () => {
                 <div className="w-12 h-12 rounded-full bg-destructive/10 flex items-center justify-center mb-4">
                   <Bug className="h-6 w-6 text-destructive" />
                 </div>
-                <h3 className="font-bold text-lg text-foreground mb-2">WordPress Gehackt</h3>
+                <h3 className="font-bold text-lg text-foreground mb-2">Beveiliging vraagt onderhoud</h3>
                 <p className="text-muted-foreground text-sm mb-4">
-                  "Ik werd om 3 uur 's nachts gebeld. Mijn website verspreidde malware naar klanten. 
-                  Google had mijn site geblokkeerd. <strong className="text-destructive">Mijn reputatie was vernietigd.</strong>"
+                  WordPress zelf, thema's en plugins hebben regelmatig updates nodig. Wie die overslaat, <strong className="text-destructive">laat bekende lekken openstaan</strong>. Reken dus tijd in voor updates en back-ups.
                 </p>
                 <div className="flex items-center gap-2 text-xs text-muted-foreground">
                   <span className="px-2 py-1 bg-destructive/10 rounded text-destructive">WordPress</span>
-                  <span>• Populair doelwit</span>
+                  <span>• Onderhoud nodig</span>
                 </div>
               </div>
 
@@ -180,15 +173,13 @@ const Vergelijking = () => {
                 <div className="w-12 h-12 rounded-full bg-destructive/10 flex items-center justify-center mb-4">
                   <RefreshCcw className="h-6 w-6 text-destructive" />
                 </div>
-                <h3 className="font-bold text-lg text-foreground mb-2">Plugin Update = Website Kapot</h3>
+                <h3 className="font-bold text-lg text-foreground mb-2">Een update kan iets breken</h3>
                 <p className="text-muted-foreground text-sm mb-4">
-                  "Na een simpele plugin update was mijn hele shop offline. De developer 
-                  rekende <strong className="text-destructive">een flink bedrag om het te herstellen</strong>. 
-                  Ik verloor 3 dagen omzet."
+                  Plugins komen van verschillende makers en passen niet altijd bij elkaar. Na een update kan een onderdeel van je site <strong className="text-destructive">ineens anders werken</strong>. Test updates eerst en houd een back-up achter de hand.
                 </p>
                 <div className="flex items-center gap-2 text-xs text-muted-foreground">
                   <span className="px-2 py-1 bg-destructive/10 rounded text-destructive">WordPress</span>
-                  <span>• Veel plugins nodig</span>
+                  <span>• Plugins van derden</span>
                 </div>
               </div>
 
@@ -197,14 +188,13 @@ const Vergelijking = () => {
                 <div className="w-12 h-12 rounded-full bg-destructive/10 flex items-center justify-center mb-4">
                   <DollarSign className="h-6 w-6 text-destructive" />
                 </div>
-                <h3 className="font-bold text-lg text-foreground mb-2">De Abonnementen Val</h3>
+                <h3 className="font-bold text-lg text-foreground mb-2">Kosten die oplopen</h3>
                 <p className="text-muted-foreground text-sm mb-4">
-                  "Wix leek goedkoop totdat ik alles optelde: abonnement + domein + e-mail + 
-                  premium features. <strong className="text-destructive">Samen veel meer dan ik had verwacht.</strong>"
+                  Bij een abonnement betaal je vaak los voor het pakket, het domein, e-mail en extra functies. <strong className="text-destructive">Tel alles bij elkaar op</strong> voor je vergelijkt. De actuele prijzen staan op de site van de aanbieder.
                 </p>
                 <div className="flex items-center gap-2 text-xs text-muted-foreground">
                   <span className="px-2 py-1 bg-destructive/10 rounded text-destructive">Wix/Squarespace</span>
-                  <span>• Verborgen kosten</span>
+                  <span>• Losse posten</span>
                 </div>
               </div>
 
@@ -213,14 +203,13 @@ const Vergelijking = () => {
                 <div className="w-12 h-12 rounded-full bg-destructive/10 flex items-center justify-center mb-4">
                   <Clock className="h-6 w-6 text-destructive" />
                 </div>
-                <h3 className="font-bold text-lg text-foreground mb-2">Tragisch Langzame Website</h3>
+                <h3 className="font-bold text-lg text-foreground mb-2">Laadtijd</h3>
                 <p className="text-muted-foreground text-sm mb-4">
-                  "Mijn Wix site laadde tergend traag, 
-                  <strong className="text-destructive">bezoekers vertrokken</strong> voordat de pagina geladen was."
+                  Hoe zwaarder de pagina, hoe langer het laden duurt. Google noemt een Largest Contentful Paint van <strong className="text-destructive">2,5 seconden of minder</strong> goed. Meet je eigen pagina met PageSpeed Insights.
                 </p>
                 <div className="flex items-center gap-2 text-xs text-muted-foreground">
                   <span className="px-2 py-1 bg-destructive/10 rounded text-destructive">Wix/Squarespace</span>
-                  <span>• JavaScript bloat</span>
+                  <span>• Meet het zelf</span>
                 </div>
               </div>
 
@@ -229,14 +218,13 @@ const Vergelijking = () => {
                 <div className="w-12 h-12 rounded-full bg-destructive/10 flex items-center justify-center mb-4">
                   <TrendingDown className="h-6 w-6 text-destructive" />
                 </div>
-                <h3 className="font-bold text-lg text-foreground mb-2">Onzichtbaar in Google</h3>
+                <h3 className="font-bold text-lg text-foreground mb-2">Vindbaarheid komt niet vanzelf</h3>
                 <p className="text-muted-foreground text-sm mb-4">
-                  "Na 6 maanden met Squarespace stond ik nog steeds nergens. Mijn concurrent 
-                  met een simpele HTML site <strong className="text-destructive">stond op pagina 1</strong>."
+                  Geen enkele bouwer zet je vanzelf bovenaan in Google. Wat telt is <strong className="text-destructive">inhoud die de vraag beantwoordt</strong>, een snelle pagina en HTML die Google direct kan lezen.
                 </p>
                 <div className="flex items-center gap-2 text-xs text-muted-foreground">
                   <span className="px-2 py-1 bg-destructive/10 rounded text-destructive">Alle builders</span>
-                  <span>• SEO nightmares</span>
+                  <span>• Inhoud telt</span>
                 </div>
               </div>
 
@@ -245,14 +233,13 @@ const Vergelijking = () => {
                 <div className="w-12 h-12 rounded-full bg-destructive/10 flex items-center justify-center mb-4">
                   <Lock className="h-6 w-6 text-destructive" />
                 </div>
-                <h3 className="font-bold text-lg text-foreground mb-2">Gevangen in het Platform</h3>
+                <h3 className="font-bold text-lg text-foreground mb-2">Afhankelijk van één platform</h3>
                 <p className="text-muted-foreground text-sm mb-4">
-                  "Ik wilde weg van Wix maar kon mijn site niet exporteren. 
-                  <strong className="text-destructive">Alles opnieuw bouwen</strong> of blijven betalen. Geen keuze."
+                  Bij een gehoste bouwer staat je site op het platform van de aanbieder. <strong className="text-destructive">Vraag vooraf na wat je kunt meenemen</strong> als je later wilt overstappen, en hoe dat gaat.
                 </p>
                 <div className="flex items-center gap-2 text-xs text-muted-foreground">
                   <span className="px-2 py-1 bg-destructive/10 rounded text-destructive">Wix/Squarespace</span>
-                  <span>• Vendor lock-in</span>
+                  <span>• Overstappen</span>
                 </div>
               </div>
             </div>
@@ -267,7 +254,7 @@ const Vergelijking = () => {
                 Eerlijke Vergelijking: Alle Opties op een Rij
               </h2>
               <p className="text-muted-foreground max-w-2xl mx-auto">
-                We hebben elke optie getest op wat écht belangrijk is voor ondernemers
+                Een overzicht op hoofdlijnen. Prijzen en mogelijkheden wijzigen: kijk voor de actuele stand op de site van elke aanbieder.
               </p>
             </div>
 
@@ -308,15 +295,15 @@ const Vergelijking = () => {
                 </thead>
                 <tbody>
                   <tr className="border-b border-border hover:bg-muted/30 transition-colors">
-                    <td className="py-4 px-4 font-medium">Setup Tijd</td>
+                    <td className="py-4 px-4 font-medium">Opzetten</td>
                     <td className="py-4 px-4 text-center">
-                      <span className="text-muted-foreground">2-4 weken</span>
+                      <span className="text-muted-foreground">Zelf installeren en inrichten</span>
                     </td>
                     <td className="py-4 px-4 text-center">
-                      <span className="text-muted-foreground">3-5 dagen</span>
+                      <span className="text-muted-foreground">Zelf opbouwen in de editor</span>
                     </td>
                     <td className="py-4 px-4 text-center">
-                      <span className="text-muted-foreground">3-5 dagen</span>
+                      <span className="text-muted-foreground">Zelf opbouwen in de editor</span>
                     </td>
                     <td className="py-4 px-4 text-center bg-primary/5">
                       <span className="font-semibold text-primary">1 tot 3 minuten bouwen</span>
@@ -353,18 +340,18 @@ const Vergelijking = () => {
                     </td>
                   </tr>
                   <tr className="border-b border-border hover:bg-muted/30 transition-colors">
-                    <td className="py-4 px-4 font-medium">Laadsnelheid (Core Web Vitals)</td>
+                    <td className="py-4 px-4 font-medium">Laadsnelheid</td>
                     <td className="py-4 px-4 text-center">
-                      <span className="text-yellow-600">Matig</span>
+                      <span className="text-muted-foreground">Hangt af van thema en plugins</span>
                     </td>
                     <td className="py-4 px-4 text-center">
-                      <span className="text-destructive">Traag</span>
+                      <span className="text-muted-foreground">Hangt af van de opbouw</span>
                     </td>
                     <td className="py-4 px-4 text-center">
-                      <span className="text-destructive">Traag</span>
+                      <span className="text-muted-foreground">Hangt af van de opbouw</span>
                     </td>
                     <td className="py-4 px-4 text-center bg-primary/5">
-                      <span className="font-semibold text-primary">Razendsnel</span>
+                      <span className="font-semibold text-primary">Licht: kant-en-klare HTML</span>
                     </td>
                   </tr>
                   <tr className="border-b border-border hover:bg-muted/30 transition-colors">
@@ -383,22 +370,22 @@ const Vergelijking = () => {
                     </td>
                   </tr>
                   <tr className="border-b border-border hover:bg-muted/30 transition-colors">
-                    <td className="py-4 px-4 font-medium">Beveiligingsrisico's</td>
+                    <td className="py-4 px-4 font-medium">Beveiliging</td>
                     <td className="py-4 px-4 text-center">
-                      <span className="text-destructive">Hoog</span>
+                      <span className="text-destructive">Zelf updates bijhouden</span>
                     </td>
                     <td className="py-4 px-4 text-center">
-                      <span className="text-muted-foreground">Laag</span>
+                      <span className="text-muted-foreground">Beheerd door de aanbieder</span>
                     </td>
                     <td className="py-4 px-4 text-center">
-                      <span className="text-muted-foreground">Laag</span>
+                      <span className="text-muted-foreground">Beheerd door de aanbieder</span>
                     </td>
                     <td className="py-4 px-4 text-center bg-primary/5">
-                      <span className="font-semibold text-primary">Geen</span>
+                      <span className="font-semibold text-primary">Weinig aanvalsoppervlak</span>
                     </td>
                   </tr>
                   <tr className="border-b border-border hover:bg-muted/30 transition-colors">
-                    <td className="py-4 px-4 font-medium">Volledige Eigendom</td>
+                    <td className="py-4 px-4 font-medium">Bestanden in eigen beheer</td>
                     <td className="py-4 px-4 text-center">
                       <Check className="h-5 w-5 text-primary mx-auto" />
                     </td>
@@ -439,10 +426,10 @@ const Vergelijking = () => {
                   <span className="text-destructive">❌</span> WordPress
                 </h3>
                 <div className="space-y-3 text-sm">
-                  <div className="flex justify-between"><span className="text-muted-foreground">Setup Tijd:</span><span>2-4 weken</span></div>
+                  <div className="flex justify-between"><span className="text-muted-foreground">Opzetten:</span><span>Zelf inrichten</span></div>
                   <div className="flex justify-between"><span className="text-muted-foreground">Kosten:</span><span className="text-destructive">Hosting en onderhoud</span></div>
                   <div className="flex justify-between"><span className="text-muted-foreground">Basis voor SEO:</span><span className="text-yellow-600">Wisselend</span></div>
-                  <div className="flex justify-between"><span className="text-muted-foreground">Beveiliging:</span><span className="text-destructive">Hoog risico</span></div>
+                  <div className="flex justify-between"><span className="text-muted-foreground">Beveiliging:</span><span className="text-destructive">Zelf updates bijhouden</span></div>
                 </div>
               </div>
 
@@ -452,10 +439,10 @@ const Vergelijking = () => {
                   <span className="text-yellow-600">⚠️</span> Wix
                 </h3>
                 <div className="space-y-3 text-sm">
-                  <div className="flex justify-between"><span className="text-muted-foreground">Setup Tijd:</span><span>3-5 dagen</span></div>
+                  <div className="flex justify-between"><span className="text-muted-foreground">Opzetten:</span><span>Zelf opbouwen</span></div>
                   <div className="flex justify-between"><span className="text-muted-foreground">Kosten:</span><span className="text-destructive">Abonnement</span></div>
                   <div className="flex justify-between"><span className="text-muted-foreground">Basis voor SEO:</span><span className="text-destructive">Wisselend</span></div>
-                  <div className="flex justify-between"><span className="text-muted-foreground">Eigendom:</span><span className="text-destructive">Geen export</span></div>
+                  <div className="flex justify-between"><span className="text-muted-foreground">Bestanden:</span><span className="text-destructive">Bij de aanbieder</span></div>
                 </div>
               </div>
 
@@ -465,10 +452,10 @@ const Vergelijking = () => {
                   <Award className="h-5 w-5" /> Onze Keuze
                 </h3>
                 <div className="space-y-3 text-sm">
-                  <div className="flex justify-between"><span className="text-muted-foreground">Setup Tijd:</span><span className="font-semibold text-primary">1 tot 3 minuten bouwen</span></div>
+                  <div className="flex justify-between"><span className="text-muted-foreground">Opzetten:</span><span className="font-semibold text-primary">1 tot 3 minuten bouwen</span></div>
                   <div className="flex justify-between"><span className="text-muted-foreground">Kosten:</span><span className="font-bold text-primary">Éénmalig</span></div>
                   <div className="flex justify-between"><span className="text-muted-foreground">Basis voor SEO:</span><span className="font-bold text-primary">Sterk</span></div>
-                  <div className="flex justify-between"><span className="text-muted-foreground">Beveiliging:</span><span className="font-semibold text-primary">Geen risico</span></div>
+                  <div className="flex justify-between"><span className="text-muted-foreground">Beveiliging:</span><span className="font-semibold text-primary">Weinig aanvalsoppervlak</span></div>
                 </div>
               </div>
             </div>
@@ -484,7 +471,7 @@ const Vergelijking = () => {
                 De Oplossing: AI + Statische HTML
               </h2>
               <p className="text-muted-foreground max-w-2xl mx-auto">
-                Een nieuwe aanpak die de problemen van traditionele builders elimineert
+                Een andere aanpak: de site wordt vooraf gebouwd en als losse bestanden geplaatst
               </p>
             </div>
 
@@ -493,9 +480,9 @@ const Vergelijking = () => {
                 <div className="w-16 h-16 rounded-full bg-primary/10 flex items-center justify-center mx-auto mb-4">
                   <Zap className="h-8 w-8 text-primary" />
                 </div>
-                <h3 className="font-bold text-lg text-foreground mb-2">Razendsnel</h3>
+                <h3 className="font-bold text-lg text-foreground mb-2">Licht en snel</h3>
                 <p className="text-muted-foreground text-sm">
-                  Statische HTML laadt in milliseconden. Geen database, geen server delays.
+                  Kant-en-klare HTML. Er is geen database die de pagina eerst moet opbouwen.
                 </p>
               </div>
 
@@ -503,9 +490,9 @@ const Vergelijking = () => {
                 <div className="w-16 h-16 rounded-full bg-primary/10 flex items-center justify-center mx-auto mb-4">
                   <Shield className="h-8 w-8 text-primary" />
                 </div>
-                <h3 className="font-bold text-lg text-foreground mb-2">100% Veilig</h3>
+                <h3 className="font-bold text-lg text-foreground mb-2">Weinig aanvalsoppervlak</h3>
                 <p className="text-muted-foreground text-sm">
-                  Geen plugins, geen database = geen kwetsbaarheden. Onhackbaar.
+                  Geen plugins en geen database, dus weinig dat kan lekken. Je accounts goed beveiligen blijft nodig.
                 </p>
               </div>
 
@@ -515,7 +502,7 @@ const Vergelijking = () => {
                 </div>
                 <h3 className="font-bold text-lg text-foreground mb-2">Éénmalig Betalen</h3>
                 <p className="text-muted-foreground text-sm">
-                  Geen maandelijkse kosten. Betaal één keer, gebruik voor altijd.
+                  Gitpage Pro reken je één keer af. AI-gebruik betaal je los aan OpenRouter, een eigen domein aan je registrar.
                 </p>
               </div>
 
@@ -523,9 +510,9 @@ const Vergelijking = () => {
                 <div className="w-16 h-16 rounded-full bg-primary/10 flex items-center justify-center mx-auto mb-4">
                   <Star className="h-8 w-8 text-primary" />
                 </div>
-                <h3 className="font-bold text-lg text-foreground mb-2">SEO Optimaal</h3>
+                <h3 className="font-bold text-lg text-foreground mb-2">Goede basis voor SEO</h3>
                 <p className="text-muted-foreground text-sm">
-                  Perfect voor Google. Schone code, snelle laadtijd, hoge rankings.
+                  Schone HTML die Google direct kan lezen. Hoe hoog je komt, hangt af van je inhoud.
                 </p>
               </div>
             </div>
@@ -539,8 +526,8 @@ const Vergelijking = () => {
               Klaar Om Te Switchen?
             </h2>
             <p className="text-xl text-primary-foreground/90 mb-8 max-w-2xl mx-auto">
-              Stop met maandelijks betalen voor langzame, onveilige websites. 
-              Ontdek waarom duizenden ondernemers de overstap maken.
+              Wil je zonder abonnement een statische site laten bouwen? 
+              Bekijk wat Gitpage doet en wat het kost.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Button asChild size="lg" variant="secondary" className="text-foreground font-semibold">
