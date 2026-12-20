@@ -96,7 +96,13 @@ if (failed) {
 
 // Onbekende URL's: GitHub Pages serveert 404.html. De lege schil laat de
 // router daar zelf de juiste pagina tonen (niet-gevonden, of /auth-doorverwijzing).
-writeFileSync(join(DIST, "404.html"), shell);
+// De 404-schil mag niet in de index: vervang de vaste robots-regel.
+const robotsTag = /<meta name="robots" content="[^"]*"\s*\/?>/;
+if (!robotsTag.test(shell)) throw new Error("[prerender] robots-regel niet gevonden in de schil");
+writeFileSync(
+  join(DIST, "404.html"),
+  shell.replace(robotsTag, '<meta name="robots" content="noindex, follow" />'),
+);
 
 const sitemap =
   `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n` +
