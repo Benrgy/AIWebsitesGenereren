@@ -426,23 +426,23 @@ const Index = () => {
               <div className="space-y-4">
                 <div className="flex justify-between items-center py-2 border-b border-border/50">
                   <span className="text-muted-foreground">Abonnement</span>
-                  <span className="font-semibold text-destructive">€20-50/mnd</span>
+                  <span className="font-semibold text-destructive">Elke maand</span>
                 </div>
                 <div className="flex justify-between items-center py-2 border-b border-border/50">
                   <span className="text-muted-foreground">Branding Verwijderen</span>
-                  <span className="font-semibold text-destructive">€8-25/mnd</span>
+                  <span className="font-semibold text-destructive">Vaak een toeslag</span>
                 </div>
                 <div className="flex justify-between items-center py-2 border-b border-border/50">
                   <span className="text-muted-foreground">Premium Features</span>
-                  <span className="font-semibold text-destructive">€12-30/mnd</span>
+                  <span className="font-semibold text-destructive">Vaak betaald</span>
                 </div>
                 <div className="flex justify-between items-center py-2 border-b border-border/50">
                   <span className="text-muted-foreground">Domein Kosten</span>
-                  <span className="font-semibold">€12-20/jaar</span>
+                  <span className="font-semibold">Elk jaar</span>
                 </div>
                 <div className="flex justify-between items-center py-3 mt-4 bg-destructive/10 rounded-lg px-4">
                   <span className="font-semibold">Totaal per Jaar</span>
-                  <span className="font-bold text-destructive text-xl">€500-1.500</span>
+                  <span className="font-bold text-destructive text-xl">Loopt elk jaar door</span>
                 </div>
               </div>
             </div>

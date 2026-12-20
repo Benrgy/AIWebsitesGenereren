@@ -27,7 +27,6 @@ const Vergelijking = () => {
         name: "WordPress",
         description: "Open-source CMS met hoge technische drempel en beveiligingsrisico's",
         brand: "Automattic",
-        rating: 3.5,
         price: "15-50",
         priceCurrency: "EUR"
       },
@@ -35,7 +34,6 @@ const Vergelijking = () => {
         name: "Wix",
         description: "Drag-and-drop website builder met maandelijkse abonnementen",
         brand: "Wix.com",
-        rating: 3.2,
         price: "18-45",
         priceCurrency: "EUR"
       },
@@ -43,7 +41,6 @@ const Vergelijking = () => {
         name: "Squarespace",
         description: "Design-gefocuste website builder met beperkte flexibiliteit",
         brand: "Squarespace",
-        rating: 3.4,
         price: "18-40",
         priceCurrency: "EUR"
       },
@@ -51,7 +48,6 @@ const Vergelijking = () => {
         name: "AI Website Generator",
         description: "Moderne AI-gestuurde oplossing met eenmalige betaling en statische HTML output",
         brand: "AI Website Generator",
-        rating: 4.8,
         price: "299",
         priceCurrency: "USD"
       }
@@ -66,7 +62,7 @@ const Vergelijking = () => {
     },
     {
       question: "Wat kost een website per jaar bij Wix?",
-      answer: "Wix kost gemiddeld €350+ per jaar als je alle kosten optelt: abonnement (€18-45/maand), domein, e-mail en premium features. Gitpage Pro kost 299 dollar eenmalig voor onbeperkt websites (prijs op 20-12-2026)."
+      answer: "Dat hangt af van het pakket; de actuele prijzen staan op wix.com. Tel abonnement, domein, e-mail en extra functies bij elkaar op. Gitpage Pro kost 299 dollar eenmalig voor onbeperkt websites (prijs op 20-12-2026)."
     },
     {
       question: "Waarom is een statische website sneller dan WordPress?",
@@ -124,7 +120,7 @@ const Vergelijking = () => {
           <div className="max-w-5xl mx-auto px-4 text-center relative">
             <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-destructive/10 text-destructive text-sm font-medium mb-6">
               <AlertTriangle className="h-4 w-4" />
-              Let Op: 73% kiest verkeerd
+              Let op: reken eerst alle kosten door
             </div>
             <h1 className="text-3xl sm:text-5xl lg:text-6xl font-bold text-foreground leading-tight mb-6">
               De <span className="text-destructive">Harde Waarheid</span> Over<br />
@@ -175,7 +171,7 @@ const Vergelijking = () => {
                 </p>
                 <div className="flex items-center gap-2 text-xs text-muted-foreground">
                   <span className="px-2 py-1 bg-destructive/10 rounded text-destructive">WordPress</span>
-                  <span>• 30.000+ hacks per dag</span>
+                  <span>• Populair doelwit</span>
                 </div>
               </div>
 
@@ -187,12 +183,12 @@ const Vergelijking = () => {
                 <h3 className="font-bold text-lg text-foreground mb-2">Plugin Update = Website Kapot</h3>
                 <p className="text-muted-foreground text-sm mb-4">
                   "Na een simpele plugin update was mijn hele shop offline. De developer 
-                  rekende <strong className="text-destructive">€800 om het te fixen</strong>. 
+                  rekende <strong className="text-destructive">een flink bedrag om het te herstellen</strong>. 
                   Ik verloor 3 dagen omzet."
                 </p>
                 <div className="flex items-center gap-2 text-xs text-muted-foreground">
                   <span className="px-2 py-1 bg-destructive/10 rounded text-destructive">WordPress</span>
-                  <span>• Gemiddeld 12 plugins nodig</span>
+                  <span>• Veel plugins nodig</span>
                 </div>
               </div>
 
@@ -203,8 +199,8 @@ const Vergelijking = () => {
                 </div>
                 <h3 className="font-bold text-lg text-foreground mb-2">De Abonnementen Val</h3>
                 <p className="text-muted-foreground text-sm mb-4">
-                  "Wix leek goedkoop totdat ik alles optelde: €18/maand + domein + e-mail + 
-                  premium features. <strong className="text-destructive">€350+ per jaar voor een simpele site.</strong>"
+                  "Wix leek goedkoop totdat ik alles optelde: abonnement + domein + e-mail + 
+                  premium features. <strong className="text-destructive">Samen veel meer dan ik had verwacht.</strong>"
                 </p>
                 <div className="flex items-center gap-2 text-xs text-muted-foreground">
                   <span className="px-2 py-1 bg-destructive/10 rounded text-destructive">Wix/Squarespace</span>
@@ -219,8 +215,8 @@ const Vergelijking = () => {
                 </div>
                 <h3 className="font-bold text-lg text-foreground mb-2">Tragisch Langzame Website</h3>
                 <p className="text-muted-foreground text-sm mb-4">
-                  "Mijn Wix site laadde in 8+ seconden. Google strafte me af, 
-                  <strong className="text-destructive">53% van bezoekers vertrok</strong> voordat de pagina geladen was."
+                  "Mijn Wix site laadde tergend traag, 
+                  <strong className="text-destructive">bezoekers vertrokken</strong> voordat de pagina geladen was."
                 </p>
                 <div className="flex items-center gap-2 text-xs text-muted-foreground">
                   <span className="px-2 py-1 bg-destructive/10 rounded text-destructive">Wix/Squarespace</span>
@@ -323,7 +319,7 @@ const Vergelijking = () => {
                       <span className="text-muted-foreground">3-5 dagen</span>
                     </td>
                     <td className="py-4 px-4 text-center bg-primary/5">
-                      <span className="font-semibold text-primary">5 minuten</span>
+                      <span className="font-semibold text-primary">1 tot 3 minuten bouwen</span>
                     </td>
                   </tr>
                   <tr className="border-b border-border hover:bg-muted/30 transition-colors">
@@ -344,13 +340,13 @@ const Vergelijking = () => {
                   <tr className="border-b border-border hover:bg-muted/30 transition-colors">
                     <td className="py-4 px-4 font-medium">Kosten Model</td>
                     <td className="py-4 px-4 text-center">
-                      <span className="text-destructive font-medium">€15-50/mnd</span>
+                      <span className="text-destructive font-medium">Hosting en onderhoud</span>
                     </td>
                     <td className="py-4 px-4 text-center">
-                      <span className="text-destructive font-medium">€18-45/mnd</span>
+                      <span className="text-destructive font-medium">Abonnement</span>
                     </td>
                     <td className="py-4 px-4 text-center">
-                      <span className="text-destructive font-medium">€18-40/mnd</span>
+                      <span className="text-destructive font-medium">Abonnement</span>
                     </td>
                     <td className="py-4 px-4 text-center bg-primary/5">
                       <span className="font-bold text-primary">Éénmalig</span>
@@ -372,18 +368,18 @@ const Vergelijking = () => {
                     </td>
                   </tr>
                   <tr className="border-b border-border hover:bg-muted/30 transition-colors">
-                    <td className="py-4 px-4 font-medium">SEO Score (Gemiddeld)</td>
+                    <td className="py-4 px-4 font-medium">Basis voor SEO</td>
                     <td className="py-4 px-4 text-center">
-                      <span className="text-yellow-600">65/100</span>
+                      <span className="text-yellow-600">Wisselend</span>
                     </td>
                     <td className="py-4 px-4 text-center">
-                      <span className="text-destructive">55/100</span>
+                      <span className="text-destructive">Wisselend</span>
                     </td>
                     <td className="py-4 px-4 text-center">
-                      <span className="text-destructive">60/100</span>
+                      <span className="text-destructive">Wisselend</span>
                     </td>
                     <td className="py-4 px-4 text-center bg-primary/5">
-                      <span className="font-bold text-primary">95/100</span>
+                      <span className="font-bold text-primary">Sterk</span>
                     </td>
                   </tr>
                   <tr className="border-b border-border hover:bg-muted/30 transition-colors">
@@ -444,8 +440,8 @@ const Vergelijking = () => {
                 </h3>
                 <div className="space-y-3 text-sm">
                   <div className="flex justify-between"><span className="text-muted-foreground">Setup Tijd:</span><span>2-4 weken</span></div>
-                  <div className="flex justify-between"><span className="text-muted-foreground">Kosten:</span><span className="text-destructive">€15-50/mnd</span></div>
-                  <div className="flex justify-between"><span className="text-muted-foreground">SEO Score:</span><span className="text-yellow-600">65/100</span></div>
+                  <div className="flex justify-between"><span className="text-muted-foreground">Kosten:</span><span className="text-destructive">Hosting en onderhoud</span></div>
+                  <div className="flex justify-between"><span className="text-muted-foreground">Basis voor SEO:</span><span className="text-yellow-600">Wisselend</span></div>
                   <div className="flex justify-between"><span className="text-muted-foreground">Beveiliging:</span><span className="text-destructive">Hoog risico</span></div>
                 </div>
               </div>
@@ -457,8 +453,8 @@ const Vergelijking = () => {
                 </h3>
                 <div className="space-y-3 text-sm">
                   <div className="flex justify-between"><span className="text-muted-foreground">Setup Tijd:</span><span>3-5 dagen</span></div>
-                  <div className="flex justify-between"><span className="text-muted-foreground">Kosten:</span><span className="text-destructive">€18-45/mnd</span></div>
-                  <div className="flex justify-between"><span className="text-muted-foreground">SEO Score:</span><span className="text-destructive">55/100</span></div>
+                  <div className="flex justify-between"><span className="text-muted-foreground">Kosten:</span><span className="text-destructive">Abonnement</span></div>
+                  <div className="flex justify-between"><span className="text-muted-foreground">Basis voor SEO:</span><span className="text-destructive">Wisselend</span></div>
                   <div className="flex justify-between"><span className="text-muted-foreground">Eigendom:</span><span className="text-destructive">Geen export</span></div>
                 </div>
               </div>
@@ -469,9 +465,9 @@ const Vergelijking = () => {
                   <Award className="h-5 w-5" /> Onze Keuze
                 </h3>
                 <div className="space-y-3 text-sm">
-                  <div className="flex justify-between"><span className="text-muted-foreground">Setup Tijd:</span><span className="font-semibold text-primary">5 minuten</span></div>
+                  <div className="flex justify-between"><span className="text-muted-foreground">Setup Tijd:</span><span className="font-semibold text-primary">1 tot 3 minuten bouwen</span></div>
                   <div className="flex justify-between"><span className="text-muted-foreground">Kosten:</span><span className="font-bold text-primary">Éénmalig</span></div>
-                  <div className="flex justify-between"><span className="text-muted-foreground">SEO Score:</span><span className="font-bold text-primary">95/100</span></div>
+                  <div className="flex justify-between"><span className="text-muted-foreground">Basis voor SEO:</span><span className="font-bold text-primary">Sterk</span></div>
                   <div className="flex justify-between"><span className="text-muted-foreground">Beveiliging:</span><span className="font-semibold text-primary">Geen risico</span></div>
                 </div>
               </div>
