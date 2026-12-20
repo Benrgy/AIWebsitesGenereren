@@ -1,4 +1,4 @@
-import { lazy, Suspense, useEffect } from "react";
+import { lazy, Suspense, useEffect, type ComponentType, type ReactNode } from "react";
 import { Toaster } from "@/components/ui/toaster";
 import { Toaster as Sonner } from "@/components/ui/sonner";
 import { TooltipProvider } from "@/components/ui/tooltip";
@@ -41,7 +41,13 @@ const PageLoader = () => (
 
 const queryClient = new QueryClient();
 
-const App = () => {
+interface AppProps {
+  // Server-side prerender geeft een StaticRouter en een helmet-context mee.
+  Router?: ComponentType<{ children: ReactNode }>;
+  helmetContext?: object;
+}
+
+const App = ({ Router = BrowserRouter, helmetContext }: AppProps = {}) => {
   useEffect(() => {
     // Safety net: surface errors that would otherwise look like a "blank screen".
     const onUnhandledRejection = (event: PromiseRejectionEvent) => {
@@ -64,12 +70,12 @@ const App = () => {
   }, []);
 
   return (
-    <HelmetProvider>
+    <HelmetProvider context={helmetContext}>
       <QueryClientProvider client={queryClient}>
         <TooltipProvider>
           <Toaster />
           <Sonner />
-          <BrowserRouter>
+          <Router>
             <ScrollRestoration />
             <SkipLink />
             <AppErrorBoundary>
@@ -92,7 +98,7 @@ const App = () => {
             </AppErrorBoundary>
             <ScrollToTop />
             <CookieConsent />
-          </BrowserRouter>
+          </Router>
         </TooltipProvider>
       </QueryClientProvider>
     </HelmetProvider>

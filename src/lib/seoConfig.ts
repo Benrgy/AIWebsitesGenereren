@@ -340,7 +340,12 @@ export const generateBreadcrumbSchema = (breadcrumbs: Array<{ name: string; url:
 });
 
 // Helper to generate full URL
-export const getFullUrl = (path: string) => `${SEO_CONFIG.site.domain}${path}`;
+// Elke pagina wordt als <route>/index.html geserveerd, dus de echte URL eindigt op "/".
+// Canonical, hreflang en schema-URL's volgen dat, anders wijzen ze naar een redirect.
+export const getFullUrl = (path: string) => {
+  const needsSlash = !path.endsWith("/") && !/\.[a-z0-9]+$/i.test(path) && !path.includes("#") && !path.includes("?");
+  return `${SEO_CONFIG.site.domain}${path}${needsSlash ? "/" : ""}`;
+};
 
 // Helper to generate hreflang tags
 export const getHreflangTags = (path: string) => [
